@@ -52,13 +52,13 @@ export const CERTIFICATIONS: Certifications[] = [
   {
     company: 'AWS',
     title: 'aws solutions architect associate',
-    dateIssued: 'sep/06, 2025 - sep/06, 2028',
+    dateIssued: 'sep/06, 2025',
     link: 'https://www.credly.com/badges/fcd37821-3a19-483e-a981-9ee3ad265061',
   },
   {
     company: 'AWS',
     title: 'aws cloud practitioner',
-    dateIssued: 'oct/25, 2024 - sep/06, 2028',
+    dateIssued: 'oct/25, 2024',
     link: 'https://www.credly.com/badges/e343268b-baec-48c1-aa56-802f64b4d050',
   },
   {
