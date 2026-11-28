@@ -45,6 +45,12 @@ export const WORK_EXPERIENCE: WorkExperience[] = [
 export const CERTIFICATIONS: Certifications[] = [
   {
     company: 'AWS',
+    title: 'aws solutions architect professional',
+    dateIssued: 'nov/16, 2026 - nov/16, 2029',
+    link: 'https://www.credly.com/badges/1d80bccb-50f8-4b6b-820a-04eac8e6ce3c',
+  },
+  {
+    company: 'AWS',
     title: 'aws solutions architect associate',
     dateIssued: 'sep/06, 2025 - sep/06, 2028',
     link: 'https://www.credly.com/badges/fcd37821-3a19-483e-a981-9ee3ad265061',
@@ -64,6 +70,12 @@ export const CERTIFICATIONS: Certifications[] = [
 ]
 
 export const PROJECTS: Projects[] = [
+  {
+    title: 'team buddy',
+    description: 'a dependency-free reference for a chat bot that orchestrates a markdown knowledge vault, an infrastructure investigation agent and a coding agent. living docs, cited answers, idempotent alert handling and bounded tools, at close to zero cost',
+    link: 'https://github.com/tainagotgithub/team-buddy',
+    uid: 'blog-5',
+  },
   {
     title: 'sre starter course',
     description: 'an end-to-end SRE project focused on system reliability. combines chaos injection (latency/failure simulation) with real-time monitoring to validate error budgets, performance bottlenecks, and graceful degradation',
