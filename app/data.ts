@@ -77,6 +77,12 @@ export const PROJECTS: Projects[] = [
     uid: 'blog-5',
   },
   {
+    title: 'vibe apps platform',
+    description: 'a self-service platform on GKE where a coding agent publishes apps on its own through MCP, and a policy, not a person reviewing PRs, decides what can ship. combines Terraform, Config Sync (pull-based GitOps), admission policies, per-app namespaces with quota and default-deny networking, and a shared gateway with authentication at the edge',
+    link: 'https://github.com/tainagotgithub/vibe-apps-platform',
+    uid: 'blog-6',
+  },
+  {
     title: 'sre starter course',
     description: 'an end-to-end SRE project focused on system reliability. combines chaos injection (latency/failure simulation) with real-time monitoring to validate error budgets, performance bottlenecks, and graceful degradation',
     link: 'https://github.com/tainagotgithub/sre-course',
